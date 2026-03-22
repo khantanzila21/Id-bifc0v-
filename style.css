@@ -1,0 +1,195 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(120deg, #e0f7fa, #f5f9fc);
+    color: #2c3e50;
+    scroll-behavior: smooth;
+}
+
+/* CONTAINER */
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(135deg, #2980b9, #1abc9c);
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Glow effect */
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    top: -100px;
+    left: -100px;
+}
+
+/* HERO TEXT */
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.tagline {
+    font-size: 1.3rem;
+    opacity: 0.9;
+    margin-bottom: 25px;
+}
+
+/* CONTACT BUTTONS */
+.contact-links a {
+    display: inline-block;
+    margin: 8px;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.3);
+    transition: all 0.3s ease;
+}
+
+.contact-links a:hover {
+    background: white;
+    color: #2980b9;
+    transform: translateY(-4px) scale(1.05);
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px 0;
+}
+
+/* HEADINGS */
+h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+/* Gradient underline */
+h2::after {
+    content: '';
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to right, #3498db, #1abc9c);
+    display: block;
+    margin: 12px auto;
+    border-radius: 5px;
+}
+
+/* FLEX GRID */
+.section .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* GLASS CARD */
+.card {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 15px;
+    min-width: 220px;
+    max-width: 260px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    transition: all 0.35s ease;
+    border: 1px solid rgba(255,255,255,0.4);
+}
+
+/* CARD HOVER EFFECT */
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+/* CARD TEXT */
+.card h3 {
+    color: #2980b9;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #444;
+}
+
+/* ABOUT TEXT */
+.section p {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+/* FOOTER */
+.footer {
+    background: linear-gradient(135deg, #2c3e50, #1abc9c);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
+
+/* SCROLL ANIMATION */
+.card {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 0.8s ease forwards;
+}
+
+/* Delay animation for multiple cards */
+.card:nth-child(2) { animation-delay: 0.2s; }
+.card:nth-child(3) { animation-delay: 0.4s; }
+.card:nth-child(4) { animation-delay: 0.6s; }
+
+/* KEYFRAMES */
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .card {
+        width: 90%;
+        max-width: none;
+    }
+
+    .container {
+        width: 95%;
+    }
+}
